@@ -1,0 +1,3 @@
+PENDING 
+
+1. Enable HTTPS for a domain hosted on NGINX
